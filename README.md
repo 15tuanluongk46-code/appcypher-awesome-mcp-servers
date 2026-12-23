@@ -375,6 +375,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://www.chronulus.com/favicon/chronulus-logo-blue-on-alpha-square-128x128.ico" alt="Chronulus AI Logo" height="14" width="14"> [Chronulus AI](https://github.com/ChronulusAI/chronulus-mcp) -  Predict anything with Chronulus AI multimodal forecasting and prediction agents ([Watch Demos on Youtube](https://youtube.com/playlist?list=PLPLu09ZbT8KKS04V6SSm2Acjv43FKq329&si=n2YER2in4gOqwssY)).
 - <img src="https://www.creatify.ai/favicon.ico" height="14"/> [Creatify](https://github.com/TSavo/creatify-mcp) - MCP Server that exposes Creatify AI API capabilities for AI video generation, including avatar videos, URL-to-video conversion, text-to-speech, and AI-powered editing tools.
 - <img src="https://www.svgrepo.com/show/495208/data.svg" height="14"/> [ZenML](https://github.com/zenml-io/mcp-zenml)<sup><sup>⭐</sup></sup> - Chat with your MLOps and LLMOps pipelines using the [ZenML](https://www.zenml.io) MCP server
+- <img src="https://raw.githubusercontent.com/15tuanluongk46-code/nano-banana-veo-mcp/main/assets/logo.png" height="14"/> [Nano Banana 3 & Veo 3.1](https://github.com/15tuanluongk46-code/nano-banana-veo-mcp) - Generate and edit 2K/4K PNG images (Google Nano Banana 3 Studio & Gemini 3.1 Flash Image) and 360p/720p MP4 videos with native synchronized audio (Veo 3.1 Lite & Flow Omni 1.2 Flash) via Apify free trial or Base USDC x402 micropayments.
 
 <br />
 
